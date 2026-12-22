@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" fill="none">
+  <defs>
+    <linearGradient id="abg" x1="0" y1="0" x2="1200" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b0f1a"/>
+      <stop offset="50%" stop-color="#141c2e"/>
+      <stop offset="100%" stop-color="#0d1220"/>
+    </linearGradient>
+    <linearGradient id="l1" x1="340" y1="110" x2="430" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60a5fa"/><stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="l2" x1="770" y1="110" x2="860" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fbbf24"/><stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <clipPath id="aclip"><rect width="1200" height="220" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#aclip)">
+    <rect width="1200" height="220" fill="url(#abg)"/>
+
+    <!-- Card 1 -->
+    <rect x="36" y="34" width="304" height="152" rx="16" fill="#152038" stroke="#60a5fa" stroke-opacity="0.48" stroke-width="1.4"/>
+    <rect x="56" y="54" width="36" height="36" rx="10" fill="#3b82f6" fill-opacity="0.2" stroke="#60a5fa" stroke-opacity="0.5"/>
+    <text x="74" y="77" text-anchor="middle" fill="#93c5fd" font-family="Consolas, monospace" font-size="14" font-weight="700">{ }</text>
+    <text x="104" y="69" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700">Veri &amp; AI Kuralı</text>
+    <text x="104" y="88" fill="#93c5fd" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600">cv_data.json · .agent/rules</text>
+    <text x="56" y="122" fill="#cbd5e1" font-family="Segoe UI, Inter, sans-serif" font-size="12.5">• İletişim, eğitim, deneyim &amp; projeler</text>
+    <text x="56" y="143" fill="#cbd5e1" font-family="Segoe UI, Inter, sans-serif" font-size="12.5">• TR / EN dinamik bölüm başlıkları</text>
+    <text x="56" y="164" fill="#cbd5e1" font-family="Segoe UI, Inter, sans-serif" font-size="12.5">• AI asistan ile sohbetten JSON</text>
+
+    <!-- Connector 1 -->
+    <line x1="348" y1="110" x2="422" y2="110" stroke="url(#l1)" stroke-width="2.5" stroke-dasharray="6 4"/>
+    <polygon points="426,110 416,104 416,116" fill="#fbbf24"/>
+    <polygon points="344,110 354,104 354,116" fill="#60a5fa"/>
+    <text x="385" y="94" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="600">--data</text>
+    <text x="385" y="132" text-anchor="middle" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="10.5">UTF-8 JSON</text>
+
+    <!-- Card 2 -->
+    <rect x="432" y="34" width="336" height="152" rx="16" fill="#231c12" stroke="#fbbf24" stroke-opacity="0.52" stroke-width="1.5"/>
+    <rect x="452" y="54" width="36" height="36" rx="10" fill="#f59e0b" fill-opacity="0.2" stroke="#fbbf24" stroke-opacity="0.55"/>
+    <path d="M462 67 H478 M462 73 H478 M462 79 H472" stroke="#fde68a" stroke-width="2" stroke-linecap="round"/>
+    <text x="500" y="69" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700">generate_cv.py Motoru</text>
+    <text x="500" y="88" fill="#fde68a" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600">Python 3.9+ · python-docx · OOXML</text>
+    <text x="452" y="122" fill="#cbd5e1" font-family="Segoe UI, Inter, sans-serif" font-size="12.5">• Birebir Jake's Resume kenar &amp; tab ayarı</text>
+    <text x="452" y="143" fill="#cbd5e1" font-family="Segoe UI, Inter, sans-serif" font-size="12.5">• Tıklanabilir siyah altı çizili linkler</text>
+    <text x="452" y="164" fill="#cbd5e1" font-family="Segoe UI, Inter, sans-serif" font-size="12.5">• Türkçe karakter tam destekli tipografi</text>
+
+    <!-- Connector 2 -->
+    <line x1="776" y1="110" x2="850" y2="110" stroke="url(#l2)" stroke-width="2.5" stroke-dasharray="6 4"/>
+    <polygon points="854,110 844,104 844,116" fill="#34d399"/>
+    <polygon points="772,110 782,104 782,116" fill="#fbbf24"/>
+    <text x="813" y="94" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="600">Export</text>
+    <text x="813" y="132" text-anchor="middle" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="10.5">Word COM</text>
+
+    <!-- Card 3 -->
+    <rect x="860" y="34" width="304" height="152" rx="16" fill="#0d2421" stroke="#34d399" stroke-opacity="0.48" stroke-width="1.4"/>
+    <rect x="880" y="54" width="36" height="36" rx="10" fill="#10b981" fill-opacity="0.2" stroke="#34d399" stroke-opacity="0.5"/>
+    <path d="M891 72 L896 77 L906 66" stroke="#6ee7b7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="928" y="69" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700">ATS Çıktı Paketi</text>
+    <text x="928" y="88" fill="#6ee7b7" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600">Tek Sayfa .DOCX + .PDF</text>
+    <text x="880" y="122" fill="#cbd5e1" font-family="Segoe UI, Inter, sans-serif" font-size="12.5">• Düzenlenebilir temiz Word dosyası</text>
+    <text x="880" y="143" fill="#cbd5e1" font-family="Segoe UI, Inter, sans-serif" font-size="12.5">• Başvuruya hazır keskin PDF çıktısı</text>
+    <text x="880" y="164" fill="#cbd5e1" font-family="Segoe UI, Inter, sans-serif" font-size="12.5">• --no-pdf ile çapraz platform destek</text>
+  </g>
+  <rect x="1" y="1" width="1198" height="218" rx="17" stroke="#fbbf24" stroke-opacity="0.26" stroke-width="1.2"/>
+</svg>

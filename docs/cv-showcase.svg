@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" fill="none">
+  <defs>
+    <linearGradient id="sbg" x1="0" y1="0" x2="1200" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="100%" stop-color="#131c31"/>
+    </linearGradient>
+    <clipPath id="sclip"><rect width="1200" height="420" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#sclip)">
+    <rect width="1200" height="420" fill="url(#sbg)"/>
+
+    <!-- Left: Dark JSON Code Card -->
+    <rect x="34" y="30" width="520" height="360" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1.4"/>
+    <rect x="34" y="30" width="520" height="36" rx="14" fill="#1e293b"/>
+    <rect x="34" y="54" width="520" height="12" fill="#1e293b"/>
+    <circle cx="56" cy="48" r="5" fill="#f87171"/>
+    <circle cx="74" cy="48" r="5" fill="#fbbf24"/>
+    <circle cx="92" cy="48" r="5" fill="#34d399"/>
+    <text x="116" y="52" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12" font-weight="700">cv_data.json</text>
+
+    <g font-family="Consolas, monospace" font-size="12.5">
+      <text x="54" y="92" fill="#94a3b8">{</text>
+      <text x="70" y="114"><tspan fill="#93c5fd">"name"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#fde68a">"Ad Soyad"</tspan><tspan fill="#94a3b8">,</tspan></text>
+      <text x="70" y="136"><tspan fill="#93c5fd">"contact"</tspan><tspan fill="#94a3b8">: [ { </tspan><tspan fill="#93c5fd">"text"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#a7f3d0">"github.com/..."</tspan><tspan fill="#94a3b8"> } ],</tspan></text>
+      <text x="70" y="158"><tspan fill="#93c5fd">"education"</tspan><tspan fill="#94a3b8">: [{</tspan></text>
+      <text x="88" y="180"><tspan fill="#93c5fd">"school"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#fde68a">"Fırat University"</tspan><tspan fill="#94a3b8">,</tspan></text>
+      <text x="88" y="202"><tspan fill="#93c5fd">"degree"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#fde68a">"B.Sc. Computer Engineering"</tspan></text>
+      <text x="70" y="224" fill="#94a3b8">}],</text>
+      <text x="70" y="246"><tspan fill="#93c5fd">"experience"</tspan><tspan fill="#94a3b8">: [{</tspan></text>
+      <text x="88" y="268"><tspan fill="#93c5fd">"title"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#fde68a">"Software Engineering Intern"</tspan><tspan fill="#94a3b8">,</tspan></text>
+      <text x="88" y="290"><tspan fill="#93c5fd">"bullets"</tspan><tspan fill="#94a3b8">: [ </tspan><tspan fill="#a7f3d0">"Engineered Clean Architecture API..."</tspan><tspan fill="#94a3b8"> ]</tspan></text>
+      <text x="70" y="312" fill="#94a3b8">}],</text>
+      <text x="70" y="334"><tspan fill="#93c5fd">"skills"</tspan><tspan fill="#94a3b8">: { </tspan><tspan fill="#93c5fd">"Languages"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#fde68a">"C#, Python, TypeScript, SQL"</tspan><tspan fill="#94a3b8"> }</tspan></text>
+      <text x="54" y="356" fill="#94a3b8">}</text>
+    </g>
+
+    <!-- Center Transform Arrow -->
+    <line x1="566" y1="210" x2="626" y2="210" stroke="#fbbf24" stroke-width="3" stroke-dasharray="6 4"/>
+    <polygon points="632,210 618,202 618,218" fill="#fbbf24"/>
+    <rect x="562" y="170" width="76" height="24" rx="12" fill="#f59e0b" fill-opacity="0.2" stroke="#fbbf24" stroke-opacity="0.6"/>
+    <text x="600" y="186" text-anchor="middle" fill="#fde68a" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="700">1 Komut</text>
+
+    <!-- Right: Crisp Jake's Resume White Paper Preview -->
+    <rect x="648" y="24" width="518" height="372" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="907" y="58" text-anchor="middle" fill="#0f172a" font-family="Georgia, Times New Roman, serif" font-size="22" font-weight="700">AD SOYAD</text>
+    <text x="907" y="75" text-anchor="middle" fill="#334155" font-family="Georgia, Times New Roman, serif" font-size="10.5">+90 5XX XXX XXXX  |  ad.soyad@mail.com  |  linkedin.com/in/...  |  github.com/...</text>
+
+    <!-- Education -->
+    <text x="676" y="102" fill="#0f172a" font-family="Georgia, Times New Roman, serif" font-size="11.5" font-weight="700" letter-spacing="0.8">EDUCATION</text>
+    <line x1="676" y1="107" x2="1138" y2="107" stroke="#0f172a" stroke-width="1.1"/>
+    <text x="676" y="124" fill="#0f172a" font-family="Georgia, Times New Roman, serif" font-size="11" font-weight="700">Fırat University</text>
+    <text x="1138" y="124" text-anchor="end" fill="#334155" font-family="Georgia, Times New Roman, serif" font-size="10.5">Elazığ, Turkey</text>
+    <text x="676" y="139" fill="#334155" font-family="Georgia, Times New Roman, serif" font-size="10.5" font-style="italic">B.Sc. in Computer Engineering</text>
+    <text x="1138" y="139" text-anchor="end" fill="#334155" font-family="Georgia, Times New Roman, serif" font-size="10.5" font-style="italic">2021 – Present</text>
+
+    <!-- Experience -->
+    <text x="676" y="168" fill="#0f172a" font-family="Georgia, Times New Roman, serif" font-size="11.5" font-weight="700" letter-spacing="0.8">EXPERIENCE</text>
+    <line x1="676" y1="173" x2="1138" y2="173" stroke="#0f172a" stroke-width="1.1"/>
+    <text x="676" y="190" fill="#0f172a" font-family="Georgia, Times New Roman, serif" font-size="11" font-weight="700">Software Engineering Intern</text>
+    <text x="1138" y="190" text-anchor="end" fill="#334155" font-family="Georgia, Times New Roman, serif" font-size="10.5">Aug 2025 – Sep 2025</text>
+    <text x="684" y="207" fill="#334155" font-family="Georgia, Times New Roman, serif" font-size="10">• Architected Clean Architecture REST APIs with CQRS, JWT &amp; Refresh Token Rotation.</text>
+    <text x="684" y="222" fill="#334155" font-family="Georgia, Times New Roman, serif" font-size="10">• Engineered real-time conflict prevention algorithms with SQL Server &amp; React TypeScript.</text>
+
+    <!-- Projects -->
+    <text x="676" y="251" fill="#0f172a" font-family="Georgia, Times New Roman, serif" font-size="11.5" font-weight="700" letter-spacing="0.8">PROJECTS</text>
+    <line x1="676" y1="256" x2="1138" y2="256" stroke="#0f172a" stroke-width="1.1"/>
+    <text x="676" y="273" fill="#0f172a" font-family="Georgia, Times New Roman, serif" font-size="10.5"><tspan font-weight="700">MedSync Platform</tspan><tspan font-style="italic"> | .NET 10, SQL Server, React 19, TypeScript</tspan></text>
+    <text x="684" y="289" fill="#334155" font-family="Georgia, Times New Roman, serif" font-size="10">• Designed 16-table BCNF relational schema with AES-256-GCM encryption &amp; atomic tx.</text>
+    <text x="676" y="308" fill="#0f172a" font-family="Georgia, Times New Roman, serif" font-size="10.5"><tspan font-weight="700">Turkish NER Engine</tspan><tspan font-style="italic"> | Python, BERT, HuggingFace, Flask</tspan></text>
+    <text x="684" y="324" fill="#334155" font-family="Georgia, Times New Roman, serif" font-size="10">• Deployed 19-category Turkish entity recognition with custom TDK post-processing rules.</text>
+
+    <!-- Skills -->
+    <text x="676" y="352" fill="#0f172a" font-family="Georgia, Times New Roman, serif" font-size="11.5" font-weight="700" letter-spacing="0.8">TECHNICAL SKILLS</text>
+    <line x1="676" y1="357" x2="1138" y2="357" stroke="#0f172a" stroke-width="1.1"/>
+    <text x="676" y="374" fill="#334155" font-family="Georgia, Times New Roman, serif" font-size="10"><tspan font-weight="700" fill="#0f172a">Languages: </tspan>C#, Python, TypeScript, SQL · <tspan font-weight="700" fill="#0f172a">Frameworks: </tspan>.NET, React, Flask, TensorFlow</text>
+  </g>
+  <rect x="1" y="1" width="1198" height="418" rx="17" stroke="#fbbf24" stroke-opacity="0.25" stroke-width="1.2"/>
+</svg>
